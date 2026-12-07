@@ -1,0 +1,32 @@
+# 编译与构建产物
+build/
+*.o
+*.a
+*.so
+
+# 大体积音视频产物与高光片段
+highlights/
+*.mp4
+*.h264
+*.yuv
+*.wav
+*.pcm
+frame_*.jpg
+
+# 模型权重（大文件勿提交）
+models/
+*.gguf
+*.rkllm
+*.rknn
+*.onnx
+
+# Web / Python 依赖与缓存
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+
+# 编辑器与运行日志
+.vscode/
+*.swp
+*.log
